@@ -1,5 +1,6 @@
 #include<stdio.h>
 int main()
 {
-  printf("hello");
+  int a=10,b=5;
+  int result=a+b;
 }
